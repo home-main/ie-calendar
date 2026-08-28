@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ie-calendar</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.8;
+         max-width: 42rem; margin: 3rem auto; padding: 0 1.2rem; color: #222; }
+  h1 { font-size: 1.6rem; border-bottom: 2px solid #eee; padding-bottom: .4rem; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #666;
+           border-top: 1px solid #eee; padding-top: 1rem; }
+  a { color: #0b6; }
+</style>
+</head>
+<body>
+
+<h1>ie-calendar</h1>
+
+<p>
+ie-calendar は、個人が自宅で運用している home automation システム
+（<a href="https://www.home-assistant.io/">Home Assistant</a>）が、
+<strong>その運用者自身の Google カレンダーを読み取って、自宅内の画面に表示する</strong>ためだけの
+連携です。一般に配布・販売しているアプリケーションではありません。
+</p>
+
+<h2>何をするもの？</h2>
+<ul>
+  <li>運用者本人の Google カレンダーから、直近の予定を読み取ります</li>
+  <li>読み取った予定を、自宅内のタブレットに表示します</li>
+  <li>予定の開始が近づいたときに、自宅内で音声で知らせます</li>
+</ul>
+
+<h2>使う人</h2>
+<p>
+この連携を使うのは、Google アカウントの所有者本人だけです。
+第三者に向けて提供しているサービスではありません。
+</p>
+
+<h2>アクセスする範囲</h2>
+<p>
+Google Calendar API の読み取りのみを使用します。
+予定の作成・変更・削除は行いません。
+</p>
+
+<h2>プライバシー</h2>
+<p>
+取り扱いについては <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。
+</p>
+
+<hr>
+
+<h2 id="en">About (English)</h2>
+<p>
+ie-calendar is a private, personal integration that allows a self-hosted
+home automation system (Home Assistant) to read the operator's own Google
+Calendar and display upcoming events on a screen inside their home.
+It is not distributed to, or used by, anyone other than the account owner.
+It uses read-only access to the Google Calendar API and never creates,
+modifies, or deletes events.
+See the <a href="./privacy.html">Privacy Policy</a>.
+</p>
+
+<footer>
+ie-calendar — 個人利用のための連携 / A personal, non-commercial integration.
+</footer>
+
+</body>
+</html>
